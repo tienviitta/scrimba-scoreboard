@@ -1,0 +1,37 @@
+<html>
+  <head>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="scores-container">
+        <h3 class="title">HOME</h3>
+        <p id="home-score" class="score"></p>
+        <div class="button-container">
+          <button class="btn" onclick="homePlusOne()">+1</button>
+          <button class="btn" onclick="homePlusTwo()">+2</button>
+          <button class="btn" onclick="homePlusThree()">+3</button>
+        </div>
+      </div>
+      <div class="game-controls">
+        <p id="game-clock"></p>
+        <button id="start-btn" class="btn" onclick="toggleClock()">
+          Start
+        </button>
+        <button id="reset-btn" class="btn" onclick="resetScores()">
+          Reset
+        </button>
+      </div>
+      <div class="scores-container">
+        <h3 class="title">AWAY</h3>
+        <p id="guest-score" class="score"></p>
+        <div class="button-container">
+          <button class="btn" onclick="guestPlusOne()">+1</button>
+          <button class="btn" onclick="guestPlusTwo()">+2</button>
+          <button class="btn" onclick="guestPlusThree()">+3</button>
+        </div>
+      </div>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
