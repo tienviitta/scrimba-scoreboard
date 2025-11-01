@@ -46,6 +46,7 @@
   border-radius: 10px;
   font-family: "Cursed Timer ULiL";
   font-size: 90px;
+  text-shadow: 0 0 20px #f94f6d;
 }
 
 .button-container {
@@ -85,6 +86,7 @@
   margin: 20px 0;
   min-width: 120px;
   text-align: center;
+  text-shadow: 0 0 20px #f94f6d;
 }
 
 #reset-btn,
